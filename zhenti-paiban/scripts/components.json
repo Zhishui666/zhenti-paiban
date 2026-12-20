@@ -1,0 +1,19 @@
+{
+ "version":"1.0",
+ "components":[
+  {"key":"box","name":"断句候选框","family":"标示","sample":"行⟦box|A⟧至⟦box|B⟧江⟦box|C⟧上⟦box|D⟧望⟦box|E⟧月⟦box|F⟧而⟦box|G⟧归⟦box|H⟧焉","rule":"统一外框。以字形可见轮廓的外接矩形居中，字母不套用普通西文基线。换行避开孤框。","test":"A 到 H 逐个查序，回读外框与字母，600 dpi 横纵偏差各不超过 1 像素。"},
+  {"key":"dot","name":"加点字","family":"标示","sample":"读懂⟦dot|行人⟧与⟦dot|“去”⟧的含义。","rule":"每个有效文字格下方一个实心圆点。跳过标点和空白，不把多字词合点。","test":"标记段数、有效文字数、PDF 实绘点数分别核对。"},
+  {"key":"u","name":"直线标示","family":"标示","sample":"请赏析⟦u|山色入窗，江声到枕。⟧","rule":"按所选正文范围画线，选内标点随文，选外标点留白。每个物理行独立续画。","test":"端点、基线位置、线宽与各行选段逐一比对。"},
+  {"key":"wave","name":"波浪线","family":"标示","sample":"文中⟦wave|行至江上望月而归焉⟧一处。","rule":"整段按行计算完整周期。同一行连续，换行重起，波形不挤进字腹。","test":"检查实际贝塞尔段数量、端点和波形高度。"},
+  {"key":"blank","name":"普通填空","family":"填空","sample":"短空______，常规__________，长空__________________。","rule":"每两个半角下划线折合一格。连续 4 至 48 个构成独立空，允许半格，不截断。","test":"连续空整体换行，不参与均分伸缩。数字为宽度，答题卡字数另外规定。"},
+  {"key":"slot","name":"带标号填空","family":"填空","sample":"先填⟦slot|A⟧，再填⟦slot|甲⟧，最后填⟦slot|①⟧。","rule":"字母与汉字居中压在横线上方。圈码另留三格。与先写序号再留空分别处理。","test":"每个标号与一条空线绑定，禁止只保留字母或只保留横线。"},
+  {"key":"sup","name":"注码","family":"文字","sample":"江上月明⟦sup|①⟧，潮声渐远。","rule":"贴前字、抬高基线，课堂版按最小 9 磅控制。","test":"开行避开孤立注码，与注释由编辑核对。"},
+  {"key":"kai","name":"材料用楷","family":"文字","sample":"题干里的⟦kai|引用材料⟧保持层次。","rule":"仅覆盖标记范围内的中文字形，段落格式保持。","test":"缺字时检查回退记录。"},
+  {"key":"bold","name":"局部加粗","family":"文字","sample":"下列说法⟦bold|不正确⟧的一项是","rule":"用独立字重，不用描边模拟。对实体试卷按底稿决定是否加粗。","test":"检查字重覆盖范围，不擅自强化否定词。"},
+  {"key":"song","name":"宋体切换","family":"文字","sample":"⟦kai|材料⟧与⟦song|题干⟧分层。","rule":"提问和说明优先宋体。字体随平台，定版以嵌字 PDF 为准。","test":"核对 PDF 字体对象和最小字号。"}
+ ],
+ "profiles":{
+  "match":{"frame_w":1.045,"frame_h":1.23,"frame_cell":1.21,"frame_pen":0.50,"frame_letter":0.97,"dot_y":0.62,"dot_d":0.137,"u_y":0.585,"u_pen":0.60,"wave_y":0.59,"wave_period":0.229,"wave_amp":0.031,"wave_pen":0.34,"blank_y":0.405,"blank_pen":0.49,"slot_latin":2.70,"slot_num":3.0,"slot_pen":0.49,"slot_y":0.51},
+  "class":{"frame_w":1.04,"frame_h":1.16,"frame_cell":1.22,"frame_pen":0.55,"frame_letter":1,"dot_y":0.61,"dot_d":0.13,"u_y":0.60,"u_pen":0.56,"wave_y":0.625,"wave_period":0.29,"wave_amp":0.051,"wave_pen":0.46,"blank_y":0.40,"blank_pen":0.56,"slot_latin":2.70,"slot_num":3.0,"slot_pen":0.56,"slot_y":0.51}
+ }
+}

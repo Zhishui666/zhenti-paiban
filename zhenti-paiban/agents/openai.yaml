@@ -1,0 +1,4 @@
+interface:
+  display_name: "真题排版"
+  short_description: "从 DEX 1.5 自动排印学生卷和教师卷，核对分值、题号、答案与版面"
+  default_prompt: "请用 $zhenti-paiban 将这套 DEX 1.5 试卷排成学生版和卷末附答案的教师版，并核验分值与答案归属。"

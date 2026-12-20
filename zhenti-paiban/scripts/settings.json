@@ -1,0 +1,4 @@
+{
+ "match":{"font":10.5,"aux":9,"width_mm":140,"top_center_mm":41.5,"footer_mm":255.4,"size_title":22,"lines":{"social":17,"social_q":18,"lit":17.8,"classical":18.5,"poem":20.5,"fill":19.7,"lang":19.7,"essay":18}},
+ "class":{"font":12,"aux":10.5,"width_mm":160.8667,"top_center_mm":23.5,"footer_mm":278.5,"size_title":22,"lines":{"social":22,"social_q":22.5,"lit":22.5,"classical":23,"poem":24,"fill":23.5,"lang":23,"essay":22.5}}
+}

@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+builds/
+out/
+sample-print/
+*.db
+*.sqlite*
+*.docx
+*.pdf
+*.zip
+*.dex.json
+!zhenti-paiban/assets/mini.dex.json
